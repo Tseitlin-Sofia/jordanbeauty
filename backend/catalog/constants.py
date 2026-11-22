@@ -1,0 +1,7 @@
+# Constants for Book model
+MAX_TITLE_BOOK_LENGTH = 255
+MAX_BOOK_PRICE_DIGITS = 10
+MAX_BOOK_PRICE_DECIMAL_PLACES = 2
+
+# Constants for Chapter model
+MAX_TITLE_CHAPTER_LENGTH = 255
