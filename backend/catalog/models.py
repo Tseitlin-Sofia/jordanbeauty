@@ -12,20 +12,5 @@ class Book(models.Model):
     )
     cover = models.ImageField(upload_to='book_covers/', null=True, blank=True)
     description = models.TextField(null=True, blank=True)
+    file = models.FileField(upload_to='book_files/', null=True, blank=True)
 
-
-class Chapter(models.Model):
-    id = models.AutoField(primary_key=True)
-    book = models.ForeignKey(Book, on_delete=models.CASCADE)
-    title = models.CharField(max_length=constants.MAX_TITLE_CHAPTER_LENGTH)
-    content = models.TextField()
-    position = models.PositiveIntegerField()
-
-    class Meta:
-        constraints = [
-            models.UniqueConstraint(
-                fields=['book', 'position'],
-                name='unique_chapter_position_per_book'
-            )
-        ]
-        ordering = ['position']
