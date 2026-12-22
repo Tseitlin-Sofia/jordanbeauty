@@ -1,0 +1,9 @@
+# Enviroments
+.env
+venv_jordanbeauty/
+
+# Database
+bookstore_db
+
+__pycache__/
+media/
