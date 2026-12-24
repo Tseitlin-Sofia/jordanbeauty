@@ -1,6 +1,6 @@
 from django.db import models
 
-from . import constants
+from config import constants
 
 
 class Book(models.Model):
@@ -13,4 +13,3 @@ class Book(models.Model):
     cover = models.ImageField(upload_to='book_covers/', null=True, blank=True)
     description = models.TextField(null=True, blank=True)
     file = models.FileField(upload_to='book_files/', null=True, blank=True)
-
